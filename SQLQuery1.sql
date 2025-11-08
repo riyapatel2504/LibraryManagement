@@ -1,0 +1,1 @@
+﻿insert into Admin values(1,'admin@gmail.com','admin');
